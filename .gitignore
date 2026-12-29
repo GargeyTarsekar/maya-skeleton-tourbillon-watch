@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.python/
+
+# Maya & Arnold generated/cache files
+*.tx
+*.ma.swp
+*.mb.swp
+incrementalSave/
+workspace.mel
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend@
+
+# Temporary render/debug folders
+renders/_tmp/
+
+# AI agent & MCP workspace files
+.agents/
+.dcc-mcp/
+.gemini/
+GEMINI.md
+.claude/
+
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
